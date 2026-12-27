@@ -14,8 +14,8 @@
     }
   </style>
   <rect class="badge" x="4" y="4" width="56" height="56" rx="14" stroke-width="3.2"/>
-  <text class="ink" x="30" y="47" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700">G</text>
-  <g transform="translate(29, 25) scale(0.92)">
+  <text class="ink" x="25" y="46" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700">G</text>
+  <g transform="translate(42.5, 35) scale(0.95)">
     <line class="antenna" x1="6.5" y1="0" x2="6.5" y2="3.5" stroke-width="1.9" stroke-linecap="round"/>
     <circle class="dot" cx="6.5" cy="0" r="2.3"/>
     <rect class="ink" x="0" y="5.5" width="2" height="4" rx="1"/>
