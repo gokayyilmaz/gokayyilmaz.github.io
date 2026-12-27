@@ -231,16 +231,43 @@ main {
 }
 
 .brand-mark {
-  width: 10px;
-  height: 10px;
-  border-radius: 2px;
-  background: var(--accent);
-  transform: rotate(45deg);
-  transition: transform 0.45s var(--ease);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  transition: transform 0.35s var(--ease);
 }
 
 .brand:hover .brand-mark {
-  transform: rotate(135deg);
+  transform: translateY(-1px) rotate(-4deg);
+}
+
+/* Notion / Manus AI style letter + robot badges (theme-synced) */
+.icon-badge {
+  display: block;
+}
+
+.icon-badge__bg,
+.icon-badge__robot {
+  fill: var(--bg);
+  stroke: var(--ink);
+  transition: stroke 0.25s var(--ease), fill 0.25s var(--ease);
+}
+
+.icon-badge__stroke {
+  stroke: var(--ink);
+  transition: stroke 0.25s var(--ease);
+}
+
+.icon-badge__ink {
+  fill: var(--ink);
+  transition: fill 0.25s var(--ease);
+}
+
+.icon-badge__dot {
+  fill: var(--accent);
 }
 
 .site-nav {
@@ -459,14 +486,32 @@ main {
 .project-link {
   display: grid;
   grid-template-columns: 44px 1fr;
-  gap: 8px;
+  gap: 18px;
   padding: 28px 0 28px 6px;
-  align-items: baseline;
+  align-items: start;
+}
+
+.project-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-top: 2px;
+  transition: transform 0.3s var(--ease);
+}
+
+.project-item:hover .project-icon {
+  transform: translateY(-2px);
+}
+
+.project-item:hover .icon-badge__bg {
+  stroke: var(--accent);
 }
 
 .project-index {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   color: var(--ink-subtle);
   transition: color 0.2s var(--ease);
 }
@@ -632,12 +677,23 @@ main {
   }
 
   .project-link {
-    grid-template-columns: 32px 1fr;
+    grid-template-columns: 36px 1fr;
+    gap: 14px;
     padding: 24px 0 12px;
   }
 
+  .project-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .project-icon .icon-badge {
+    width: 36px;
+    height: 36px;
+  }
+
   .repo-link {
-    margin: 0 0 24px 40px;
+    margin: 0 0 24px 50px;
     justify-self: start;
   }
 }

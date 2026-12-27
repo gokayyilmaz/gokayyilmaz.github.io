@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ece's Game World">
+  <style>
+    .badge { fill: #ffffff; stroke: #151513; }
+    .ink { fill: #151513; }
+    .robot-body { fill: #ffffff; stroke: #151513; }
+    .antenna { stroke: #151513; }
+    .dot { fill: #e67e5e; }
+    @media (prefers-color-scheme: dark) {
+      .badge { fill: #1a1a18; stroke: #f2f0ea; }
+      .ink { fill: #f2f0ea; }
+      .robot-body { fill: #1a1a18; stroke: #f2f0ea; }
+      .antenna { stroke: #f2f0ea; }
+      .dot { fill: #e67e5e; }
+    }
+  </style>
+  <rect class="badge" x="4" y="4" width="56" height="56" rx="14" stroke-width="3.2"/>
+  <text class="ink" x="27" y="47" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="43" font-weight="700">E</text>
+  <g transform="translate(38, 25) scale(0.95)">
+    <line class="antenna" x1="6.5" y1="0" x2="6.5" y2="3.5" stroke-width="1.9" stroke-linecap="round"/>
+    <circle class="dot" cx="6.5" cy="0" r="2.3"/>
+    <rect class="ink" x="0" y="5.5" width="2" height="4" rx="1"/>
+    <rect class="ink" x="11" y="5.5" width="2" height="4" rx="1"/>
+    <rect class="robot-body" x="1.5" y="3.5" width="10" height="8" rx="2.6" stroke-width="1.9"/>
+    <circle class="ink" cx="4.6" cy="7.5" r="1.15"/>
+    <circle class="ink" cx="8.4" cy="7.5" r="1.15"/>
+  </g>
+</svg>
