@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+  <title>Gökay Yılmaz — Selected Web Projects</title>
+  <meta name="description" content="A minimalist index of web apps, browser games, and playful experiments built by Gökay Yılmaz and hosted on GitHub Pages.">
+  <meta property="og:title" content="Gökay Yılmaz — Selected Web Projects">
+  <meta property="og:description" content="Web apps, browser games, and playful experiments hosted on GitHub Pages.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gokayyilmaz.github.io/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#projects">Skip to projects</a>
+
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Gökay Yılmaz home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">gokayyilmaz</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="https://github.com/gokayyilmaz" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button class="theme-toggle" type="button" id="theme-toggle">
+          <span class="theme-option theme-option--light" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </span>
+          <span class="theme-option theme-option--dark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </span>
+          <span class="visually-hidden theme-label--to-dark">Switch to dark theme</span>
+          <span class="visually-hidden theme-label--to-light">Switch to light theme</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Live Index · 4 Projects on GitHub Pages</span>
+        </p>
+        <h1 id="hero-title">
+          Small, thoughtful things<br>
+          built for the <em>web</em>.
+        </h1>
+        <p class="hero-copy">
+          A quiet home for interactive experiments, browser games, and personal tools
+          by Gökay Yılmaz — crafted with curiosity, zero bloat, and care.
+        </p>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-heading">
+        <div class="section-bar">
+          <h2 id="projects-heading" class="section-title">Selected Projects</h2>
+
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-filter="games" aria-pressed="false">Games</button>
+            <button class="filter-btn" type="button" data-filter="kids" aria-pressed="false">For Kids</button>
+            <button class="filter-btn" type="button" data-filter="apps" aria-pressed="false">Web Apps</button>
+          </div>
+        </div>
+
+        <ol class="project-list" id="project-list">
+          <li class="project-item" data-categories="games kids">
+            <a class="project-link" href="https://gokayyilmaz.github.io/ece-games/" target="_blank" rel="noopener noreferrer">
+              <div class="project-index" aria-hidden="true">01</div>
+              <div class="project-main">
+                <div class="project-title-row">
+                  <h3 class="project-title">Ece's Game World</h3>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-desc">
+                  Six joyful one-button and touch mini games crafted for 4-year-olds — forest jumping,
+                  butterfly gliding, rainbow towers, star fishing, driving, and space orbits. Includes
+                  a stress-free mode, Turkish voice-overs, and a sticker album.
+                </p>
+                <div class="project-meta">
+                  <span class="meta-tag">JavaScript</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-tag">Canvas</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-tag">Kids</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-year">2026</span>
+                </div>
+              </div>
+            </a>
+            <a class="repo-link" href="https://github.com/gokayyilmaz/ece-games" target="_blank" rel="noopener noreferrer" aria-label="View source code for Ece's Game World on GitHub">
+              Source
+            </a>
+          </li>
+
+          <li class="project-item" data-categories="kids apps">
+            <a class="project-link" href="https://gokayyilmaz.github.io/toddlers-dinosaur/" target="_blank" rel="noopener noreferrer">
+              <div class="project-index" aria-hidden="true">02</div>
+              <div class="project-main">
+                <div class="project-title-row">
+                  <h3 class="project-title">Dino Friends</h3>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-desc">
+                  An offline-ready, voice-guided dinosaur learning app for toddlers (ages 3–4).
+                  Discover 12 dinosaurs with narrated Turkish facts, playful roars, and two gentle
+                  mini games designed with zero reading required.
+                </p>
+                <div class="project-meta">
+                  <span class="meta-tag">TypeScript</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-tag">PWA</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-tag">Audio</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-year">2026</span>
+                </div>
+              </div>
+            </a>
+            <a class="repo-link" href="https://github.com/gokayyilmaz/toddlers-dinosaur" target="_blank" rel="noopener noreferrer" aria-label="View source code for Dino Friends on GitHub">
+              Source
+            </a>
+          </li>
+
+          <li class="project-item" data-categories="apps">
+            <a class="project-link" href="https://gokayyilmaz.github.io/film-analyzer/" target="_blank" rel="noopener noreferrer">
+              <div class="project-index" aria-hidden="true">03</div>
+              <div class="project-main">
+                <div class="project-title-row">
+                  <h3 class="project-title">Film Analyzer</h3>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-desc">
+                  A personal movie archive presenting 36 films with short, spoiler-free synopses,
+                  full-size poster previews, instant search, genre and year filters, and similar
+                  movie recommendations — all in a single fast static page.
+                </p>
+                <div class="project-meta">
+                  <span class="meta-tag">HTML</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-tag">Static App</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-tag">Archive</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-year">2026</span>
+                </div>
+              </div>
+            </a>
+            <a class="repo-link" href="https://github.com/gokayyilmaz/film-analyzer" target="_blank" rel="noopener noreferrer" aria-label="View source code for Film Analyzer on GitHub">
+              Source
+            </a>
+          </li>
+
+          <li class="project-item" data-categories="games apps">
+            <a class="project-link" href="https://gokayyilmaz.github.io/photo-puzzle-game/" target="_blank" rel="noopener noreferrer">
+              <div class="project-index" aria-hidden="true">04</div>
+              <div class="project-main">
+                <div class="project-title-row">
+                  <h3 class="project-title">Photo Puzzle Game</h3>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-desc">
+                  A responsive jigsaw puzzle game built with React, Vite, and TypeScript. Play with
+                  bundled scenes or upload any local photo (including HEIC/HEIF), pick 6–96 interlocking
+                  pieces, and drag, rotate, sort, and snap entirely in the browser.
+                </p>
+                <div class="project-meta">
+                  <span class="meta-tag">TypeScript</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-tag">React</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-tag">Client-Side</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-year">2026</span>
+                </div>
+              </div>
+            </a>
+            <a class="repo-link" href="https://github.com/gokayyilmaz/photo-puzzle-game" target="_blank" rel="noopener noreferrer" aria-label="View source code for Photo Puzzle Game on GitHub">
+              Source
+            </a>
+          </li>
+        </ol>
+
+        <p class="empty-state" id="empty-state" hidden>No projects match this filter.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-left">
+        <span>© <span id="year">2026</span> Gökay Yılmaz</span>
+        <span class="meta-sep" aria-hidden="true">·</span>
+        <span>gokayyilmaz.github.io</span>
+      </div>
+      <div class="footer-right">
+        <a href="https://github.com/gokayyilmaz?tab=repositories" target="_blank" rel="noopener noreferrer">
+          All repositories ↗
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
